@@ -11,8 +11,12 @@ that declares it, so two venues never collide and nobody can squat another venue
 the directory, or attaches a creator's identity, only with that creator's authorization: the creator calls, or signs
 (EIP-712, or ERC-1271 for a contract account). Nothing declared can change.
 
-**Status: draft, submitted as [ethereum/ERCs#2106](https://github.com/ethereum/ERCs/pull/2106).** The text is in
-[`ERCS/erc-8462.md`](ERCS/erc-8462.md). The editors assigned it ERC-8462 on 2026-10-27. Discussion: [Ethereum
+**Status: Draft, on ethereum/ERCs master:
+[`ERCS/erc-8462.md`](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-8462.md).** Merged on 2026-12-01
+([ethereum/ERCs#2106](https://github.com/ethereum/ERCs/pull/2106)), then updated by
+[#2277](https://github.com/ethereum/ERCs/pull/2277) and, on 2026-12-13, by [#2286](https://github.com/ethereum/ERCs/pull/2286)
+and [#2293](https://github.com/ethereum/ERCs/pull/2293). The copy in [`ERCS/erc-8462.md`](ERCS/erc-8462.md) is master's at
+`0c9948a5`. The editors assigned it ERC-8462 on 2026-10-27. Discussion: [Ethereum
 Magicians](https://ethereum-magicians.org/t/erc-8462-launch-declarations/30038).
 
 ## Why
